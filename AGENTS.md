@@ -6,14 +6,14 @@ Personal VS Code color theme. It is a fork of "Dark Minimal Theme(SM)" from the 
 
 - `original/dark-minimal-theme-color-theme.json`: upstream theme, untouched. Don't edit it.
 - `build.js`: the palette (`p`) and the `added` color map. It writes `themes/dark-minimal-color-theme.json`. Upstream colors always override `added`, so the original look is preserved. Change colors here, never in the generated file.
-- `package.json`: an extension that contributes the theme only, with no code. Publisher is `diego-local` and it isn't published anywhere.
+- `package.json`: an extension that contributes the theme only, with no code. Publisher is `Diego430` (VS Code Marketplace); not published yet.
 - `LICENSE.txt`: upstream MIT license. Keep it.
 
 ## Build and install
 
 ```sh
 node build.js
-npx @vscode/vsce package --allow-missing-repository
+npx @vscode/vsce package
 code --install-extension dark-minimal-revived-1.0.0.vsix --profile React
 ```
 

@@ -8,6 +8,6 @@ Rebuild and install:
 
 ```sh
 node build.js
-npx @vscode/vsce package --allow-missing-repository
+npx @vscode/vsce package
 code --install-extension dark-minimal-revived-1.0.0.vsix --profile React
 ```
