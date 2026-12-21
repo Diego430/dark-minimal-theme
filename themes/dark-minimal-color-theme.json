@@ -124,6 +124,7 @@
 		"settings.dropdownBorder": "#343D4A",
 		"settings.modifiedItemIndicator": "#7FE9DE99",
 		"sideBarSectionHeader.border": "#343D4A",
+		"multiDiffEditor.headerBackground": "#272D38",
 		"panelSection.border": "#343D4A",
 		"panelSectionHeader.border": "#343D4A",
 		"peekViewResult.lineForeground": "#738699",

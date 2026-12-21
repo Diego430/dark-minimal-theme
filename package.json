@@ -2,7 +2,7 @@
 	"name": "dark-minimal-revived",
 	"displayName": "Dark Minimal Revived",
 	"description": "Fork of the Dark Minimal theme by SIRILMP, extended for the VS Code Modern UI.",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"publisher": "Diego430",
 	"license": "MIT",
 	"icon": "icon.png",
@@ -10,8 +10,12 @@
 		"type": "git",
 		"url": "https://github.com/Diego430/dark-minimal-theme"
 	},
-	"engines": { "vscode": "^1.100.0" },
-	"categories": ["Themes"],
+	"engines": {
+		"vscode": "^1.100.0"
+	},
+	"categories": [
+		"Themes"
+	],
 	"contributes": {
 		"themes": [
 			{

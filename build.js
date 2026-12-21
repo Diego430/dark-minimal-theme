@@ -160,6 +160,7 @@ const added = {
 
 	// Panels, status bar, notifications
 	"sideBarSectionHeader.border": p.border,
+	"multiDiffEditor.headerBackground": p.widget,
 	"panelSection.border": p.border,
 	"panelSectionHeader.border": p.border,
 	"peekViewResult.lineForeground": p.muted,
