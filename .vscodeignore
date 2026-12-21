@@ -4,3 +4,4 @@ original/**
 .git/**
 CLAUDE.md
 AGENTS.md
+.gitignore

@@ -1,7 +1,7 @@
 {
-	"name": "dark-minimal-local",
-	"displayName": "Dark Minimal (Diego)",
-	"description": "Personal fork of the Dark Minimal theme by SIRILMP, extended for the VS Code Modern UI.",
+	"name": "dark-minimal-revived",
+	"displayName": "Dark Minimal Revived",
+	"description": "Fork of the Dark Minimal theme by SIRILMP, extended for the VS Code Modern UI.",
 	"version": "1.0.0",
 	"publisher": "diego-local",
 	"license": "MIT",
@@ -11,7 +11,7 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "Dark Minimal (Diego)",
+				"label": "Dark Minimal Revived",
 				"uiTheme": "vs-dark",
 				"path": "./themes/dark-minimal-color-theme.json"
 			}

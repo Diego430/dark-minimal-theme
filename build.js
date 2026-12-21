@@ -251,7 +251,7 @@ const added = {
 const src = path.join(__dirname, "original", "dark-minimal-theme-color-theme.json");
 const original = JSON.parse(fs.readFileSync(src, "utf8").replace(/^\uFEFF/, ""));
 const theme = {
-	name: "Dark Minimal (Diego)",
+	name: "Dark Minimal Revived",
 	type: "dark",
 	colors: { ...added, ...original.colors },
 	tokenColors: original.tokenColors,

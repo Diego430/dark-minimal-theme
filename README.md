@@ -1,4 +1,4 @@
-# Dark Minimal (Diego)
+# Dark Minimal Revived
 
 Personal fork of "Dark Minimal Theme(SM)" by Siril M Philip (MIT, see LICENSE.txt), which was dropped from the `sirilmp.dark-theme-sm` extension in 3.11.x.
 
@@ -9,5 +9,5 @@ Rebuild and install:
 ```sh
 node build.js
 npx @vscode/vsce package --allow-missing-repository
-code --install-extension dark-minimal-local-1.0.0.vsix --profile React
+code --install-extension dark-minimal-revived-1.0.0.vsix --profile React
 ```

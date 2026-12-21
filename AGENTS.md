@@ -1,4 +1,4 @@
-# Dark Minimal (Diego)
+# Dark Minimal Revived
 
 Personal VS Code color theme. It is a fork of "Dark Minimal Theme(SM)" from the `sirilmp.dark-theme-sm` extension (MIT, Siril M Philip). Upstream dropped Dark Minimal from the theme list in 3.11.x, although the JSON file still ships, so the theme is no longer maintained there. The goal is to keep it as it was and add the colors newer VS Code reads (Modern UI, chat, agents), which the upstream theme never defined.
 
@@ -14,7 +14,7 @@ Personal VS Code color theme. It is a fork of "Dark Minimal Theme(SM)" from the 
 ```sh
 node build.js
 npx @vscode/vsce package --allow-missing-repository
-code --install-extension dark-minimal-local-1.0.0.vsix --profile React
+code --install-extension dark-minimal-revived-1.0.0.vsix --profile React
 ```
 
 Bump `version` in `package.json` before repackaging so VS Code picks up the update. Then reload the window.
