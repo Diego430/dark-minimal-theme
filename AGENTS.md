@@ -45,4 +45,4 @@ The editor is lighter than the chrome, which is the opposite of VS Code's own da
 - VS Code 1.151.1. The theme is installed and active in the **React** profile, which also has `workbench.experimental.modernUI: true` and `window.density.layout: "compact"`. `sirilmp.dark-theme-sm` was uninstalled from React only, since other profiles may still use it.
 - The 198 added keys are the keys built-in `2026-dark.json` ("VS Code Dark") defines and upstream lacks. To check coverage again after a VS Code update, diff the color keys of the generated theme against `<VS Code install>/resources/app/extensions/theme-defaults/themes/2026-dark.json`, following its `include` chain.
 - Not reviewed on screen yet. The added colors for tabs, menus, the command center, chat and agents are a first pass that need checking visually with the Modern UI on.
-- Git repository on `main`, pushed to the private GitHub repo `Diego430/dark-minimal-theme`.
+- Git repository on `main`, pushed to the public GitHub repo `Diego430/dark-minimal-theme`.
