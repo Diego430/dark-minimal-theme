@@ -1,0 +1,5 @@
+build.js
+original/**
+*.vsix
+.git/**
+CLAUDE.md
