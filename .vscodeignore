@@ -3,3 +3,4 @@ original/**
 *.vsix
 .git/**
 CLAUDE.md
+AGENTS.md
